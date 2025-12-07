@@ -1,0 +1,62 @@
+body {
+    padding: 0;
+    margin: 0;
+    position: fixed;
+    font-size: 16px;
+    width: 100vw;
+    height: 100vh;
+}
+
+.upper-bar {
+   height: 10vh;
+}
+
+.upper-bar-content {
+    height: 100%
+}
+
+.simuation-title {
+    padding: 0;
+}
+
+#p5Canvas {
+    height: 90vh;
+}
+
+#mainSpectrumGraphParent0 {
+   height: 80vh;                    /* 親要素の高さを画面の80%に設定 */
+   width: 80vh;                     /* 幅も80vhに設定（正方形にするため） */
+   position: relative;              /* 子要素に相対位置を設定 */
+   background: url("hsv.jpg") no-repeat center center;  /* 画像を中央に配置 */
+   background-size: 87% 76%;        /* 画像を~%のサイズに縮小（幅と高さの両方を縮小） */
+   background-position: 79% 53%; 
+   opacity: 0.8;                    /* 画像の透過度を設定 */
+   display: flex;                   /* flexboxを使用して中央に配置 */
+   justify-content:center;         /* 横方向に中央に配置 */
+   align-items: center;             /* 縦方向に中央に配置 */
+}
+
+#mainSpectrumGraphParent {
+   height: 80vh;
+}
+
+
+#mainSpectrumGraph0 {
+   position: absolute;              /* グラフが画像の上に表示されるように */
+   width: 100%;                      /* 親要素に合わせて幅を100%に設定 */
+   height: 100%;                     /* 親要素に合わせて高さを100%に設定 */
+}
+
+#mainSpectrumGraph {
+}
+
+
+#color {
+   height: 10vh;
+   font-size: 16px;
+}
+
+
+.color-display {
+   height: 5vh;
+}
